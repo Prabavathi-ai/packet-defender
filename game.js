@@ -25,6 +25,7 @@ const PH=[
   {t:"botnet C2 beacon",bad:true,lvl:3},
   {t:"UDP flood 10Gbps",bad:true,lvl:4},
   {t:"Session cookie renew",bad:false,lvl:4},
+  {t:"Zero-day payload",bad:true,lvl:4},
 ];
 const ALL=PH;
 
