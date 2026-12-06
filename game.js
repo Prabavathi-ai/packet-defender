@@ -7,6 +7,7 @@ const PH=[
   {t:"GET /index.html",bad:false,lvl:0},
   {t:"<script>steal()</script>",bad:true,lvl:0},
   {t:"HTTP 200 OK",bad:false,lvl:0},
+  {t:"rm -rf /",bad:true,lvl:0},
 ];
 const ALL=PH;
 
