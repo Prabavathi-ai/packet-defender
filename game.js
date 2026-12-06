@@ -6,6 +6,7 @@ const PH=[
   {t:"DROP TABLE users;",bad:true,lvl:0},
   {t:"GET /index.html",bad:false,lvl:0},
   {t:"<script>steal()</script>",bad:true,lvl:0},
+  {t:"HTTP 200 OK",bad:false,lvl:0},
 ];
 const ALL=PH;
 
