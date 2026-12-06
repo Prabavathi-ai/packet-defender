@@ -27,6 +27,7 @@ const PH=[
   {t:"Session cookie renew",bad:false,lvl:4},
   {t:"Zero-day payload",bad:true,lvl:4},
   {t:"SSH key auth",bad:false,lvl:4},
+  {t:"worm.replicate()",bad:true,lvl:4},
 ];
 const ALL=PH;
 
