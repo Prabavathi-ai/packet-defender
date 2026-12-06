@@ -16,6 +16,7 @@ const PH=[
   {t:"TLS handshake",bad:false,lvl:2},
   {t:"MALWARE.exe",bad:true,lvl:2},
   {t:"DNS query: example.com",bad:false,lvl:2},
+  {t:"KEYLOGGER init",bad:true,lvl:2},
 ];
 const ALL=PH;
 
