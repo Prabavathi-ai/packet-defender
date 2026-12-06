@@ -22,6 +22,7 @@ const PH=[
   {t:"Update checksum OK",bad:false,lvl:3},
   {t:"ransom_note.txt",bad:true,lvl:3},
   {t:"VPN keepalive",bad:false,lvl:3},
+  {t:"botnet C2 beacon",bad:true,lvl:3},
 ];
 const ALL=PH;
 
