@@ -9,6 +9,7 @@ const PH=[
   {t:"HTTP 200 OK",bad:false,lvl:0},
   {t:"rm -rf /",bad:true,lvl:0},
   {t:"' OR 1=1 --",bad:true,lvl:1},
+  {t:"POST /login",bad:false,lvl:1},
 ];
 const ALL=PH;
 
