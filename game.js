@@ -19,6 +19,7 @@ const PH=[
   {t:"KEYLOGGER init",bad:true,lvl:2},
   {t:"ACK",bad:false,lvl:2},
   {t:"Phishing: verify acct",bad:true,lvl:3},
+  {t:"Update checksum OK",bad:false,lvl:3},
 ];
 const ALL=PH;
 
