@@ -14,6 +14,7 @@ const PH=[
   {t:"../../etc/passwd",bad:true,lvl:1},
   {t:"SYN FLOOD x9999",bad:true,lvl:1},
   {t:"TLS handshake",bad:false,lvl:2},
+  {t:"MALWARE.exe",bad:true,lvl:2},
 ];
 const ALL=PH;
 
