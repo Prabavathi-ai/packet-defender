@@ -13,6 +13,7 @@ const PH=[
   {t:"PING 8.8.8.8",bad:false,lvl:1},
   {t:"../../etc/passwd",bad:true,lvl:1},
   {t:"SYN FLOOD x9999",bad:true,lvl:1},
+  {t:"TLS handshake",bad:false,lvl:2},
 ];
 const ALL=PH;
 
