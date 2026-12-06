@@ -23,6 +23,7 @@ const PH=[
   {t:"ransom_note.txt",bad:true,lvl:3},
   {t:"VPN keepalive",bad:false,lvl:3},
   {t:"botnet C2 beacon",bad:true,lvl:3},
+  {t:"UDP flood 10Gbps",bad:true,lvl:4},
 ];
 const ALL=PH;
 
