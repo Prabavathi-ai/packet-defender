@@ -12,6 +12,7 @@ const PH=[
   {t:"POST /login",bad:false,lvl:1},
   {t:"PING 8.8.8.8",bad:false,lvl:1},
   {t:"../../etc/passwd",bad:true,lvl:1},
+  {t:"SYN FLOOD x9999",bad:true,lvl:1},
 ];
 const ALL=PH;
 
