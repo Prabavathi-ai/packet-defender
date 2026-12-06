@@ -5,6 +5,7 @@ const W=800,H=500,SERVER_X=W-46,LANES=[120,190,260,330,400];
 const PH=[
   {t:"DROP TABLE users;",bad:true,lvl:0},
   {t:"GET /index.html",bad:false,lvl:0},
+  {t:"<script>steal()</script>",bad:true,lvl:0},
 ];
 const ALL=PH;
 
